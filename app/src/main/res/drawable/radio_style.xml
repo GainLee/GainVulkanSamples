@@ -3,7 +3,7 @@
   ~
   ~ Copyright (C) by Gain
   ~
-  ~ This code is licensed under the MIT license (MIT) (http://opensource.org/licenses/MIT)
+  ~ SPDX-License-Identifier: LicenseRef-MITNC-1.0
   -->
 
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
